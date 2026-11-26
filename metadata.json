@@ -1,0 +1,6 @@
+{
+  "name": "Hustle Hamster Run",
+  "description": "A cyberpunk 2D endless runner mini-game for Hustle Hamster ($HUSTLE) on Solana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
